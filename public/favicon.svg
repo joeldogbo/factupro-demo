@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Green rounded background -->
+  <rect width="32" height="32" rx="7" fill="#16a34a"/>
+  <!-- Receipt paper body -->
+  <path d="M8 5h16v19l-2-1.4-2 1.4-2-1.4-2 1.4-2-1.4-2 1.4-2-1.4V5z" fill="#fff"/>
+  <!-- Receipt serrated bottom (zigzag) -->
+  <path d="M8 24l2 1.4 2-1.4 2 1.4 2-1.4 2 1.4 2-1.4 2 1.4V24H8z" fill="#bbf7d0"/>
+  <!-- Lines on receipt -->
+  <rect x="11" y="9"  width="10" height="1.5" rx="0.75" fill="#16a34a" opacity=".9"/>
+  <rect x="11" y="12" width="7"  height="1.5" rx="0.75" fill="#16a34a" opacity=".6"/>
+  <rect x="11" y="15" width="10" height="1.5" rx="0.75" fill="#16a34a" opacity=".6"/>
+  <rect x="11" y="18" width="5"  height="1.5" rx="0.75" fill="#16a34a" opacity=".9"/>
+</svg>

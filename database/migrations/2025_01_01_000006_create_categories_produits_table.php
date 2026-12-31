@@ -1,0 +1,25 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('categories_produits', function (Blueprint $table) {
+            $table->id();
+            $table->string('code')->unique();
+            $table->string('nom');
+            $table->text('description')->nullable();
+            $table->string('couleur', 20)->default('#3B82F6');
+            $table->timestamps();
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('categories_produits');
+    }
+};

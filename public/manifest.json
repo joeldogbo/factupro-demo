@@ -1,0 +1,53 @@
+{
+    "name": "FactuPro Démo",
+    "short_name": "FactuPro Démo",
+    "description": "Application de gestion des factures et clients — FactuPro Démo",
+    "start_url": "/dashboard",
+    "scope": "/",
+    "display": "standalone",
+    "display_override": ["standalone", "minimal-ui", "browser"],
+    "background_color": "#f4f7f4",
+    "theme_color": "#16a34a",
+    "orientation": "portrait-primary",
+    "lang": "fr",
+    "dir": "ltr",
+    "categories": ["business", "finance", "productivity"],
+    "icons": [
+        {
+            "src": "/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-maskable.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Nouvelle Facture",
+            "short_name": "Nouvelle",
+            "description": "Créer une nouvelle facture",
+            "url": "/factures/create",
+            "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+        },
+        {
+            "name": "Tableau de bord",
+            "short_name": "Dashboard",
+            "description": "Voir le tableau de bord",
+            "url": "/dashboard",
+            "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+        },
+        {
+            "name": "Clients",
+            "short_name": "Clients",
+            "description": "Gérer les clients",
+            "url": "/clients",
+            "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+        }
+    ],
+    "prefer_related_applications": false
+}

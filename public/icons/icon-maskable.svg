@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Full background for maskable icon (safe zone = center 80%) -->
+  <rect width="512" height="512" fill="#16a34a"/>
+  <!-- Rounded card centered in safe zone -->
+  <rect x="128" y="128" width="256" height="256" rx="44" fill="#fff"/>
+  <!-- Receipt lines inside card -->
+  <rect x="176" y="192" width="160" height="20" rx="10" fill="#16a34a" opacity=".9"/>
+  <rect x="176" y="228" width="112" height="16" rx="8" fill="#16a34a" opacity=".55"/>
+  <rect x="176" y="260" width="160" height="16" rx="8" fill="#16a34a" opacity=".55"/>
+  <rect x="176" y="292" width="80"  height="16" rx="8" fill="#16a34a" opacity=".9"/>
+  <!-- Zigzag bottom of receipt -->
+  <path d="M128 340 l16 12 16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12V384H128z" fill="#bbf7d0"/>
+</svg>
