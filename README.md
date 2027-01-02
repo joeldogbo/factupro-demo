@@ -6,13 +6,17 @@ Application web de gestion de factures : clients, produits, factures, export PDF
 
 ## Captures d'écran
 
-Emplacements prévus. Déposer les images dans `docs/captures/`, puis remplacer chaque ligne « à ajouter » par l'image.
+### Tableau de bord
 
-| Écran | Fichier attendu | Image |
-|---|---|---|
-| Tableau de bord | `docs/captures/tableau-de-bord.png` | _à ajouter_ |
-| Création d'une facture | `docs/captures/nouvelle-facture.png` | _à ajouter_ |
-| Facture en PDF | `docs/captures/facture-pdf.png` | _à ajouter_ |
+![Tableau de bord : compteurs de factures, taux de paiement et actions rapides](docs/captures/tableau-de-bord.png)
+
+### Création d'une facture
+
+![Formulaire de création d'une facture avec calcul du total TTC](docs/captures/nouvelle-facture.png)
+
+### Facture en PDF
+
+<img src="docs/captures/facture-pdf.png" alt="Facture exportée en PDF au format A4" width="600">
 
 ## Fonctions
 
